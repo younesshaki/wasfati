@@ -1,0 +1,81 @@
+/* Global styles - you can expand this later or replace with modules/Tailwind */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  background-color: #f5f5f5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-container {
+  padding: 1rem;
+}
+
+.search-section input {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.detail-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+detail-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.detail-container button {
+  margin-top: 1rem;
+}
+
+.notfound-container {
+  text-align: center;
+  padding: 2rem;
+}
+
+.notfound-container a {
+  color: blue;
+  text-decoration: underline;
+}
